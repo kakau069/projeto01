@@ -1,0 +1,63 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe4ec;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: #ad1457;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2 {
+    color: #c2185b;
+    margin-top: 30px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Menu (lista) */
+ul {
+    list-style-type: square;
+    background-color: #ffffff;
+    padding: 15px;
+    border: 2px solid #c2185b;
+    width: 200px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #c2185b;
+}
+
+a:hover {
+    color: #880e4f;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+/* Células da tabela */
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #999;
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: #f8bbd0;
+}
